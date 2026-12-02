@@ -2,33 +2,60 @@ import { type SkillCategory } from "./types";
 
 export const skills: SkillCategory[] = [
   {
-    category: "Backend & Microservices",
-    skills: ["PHP", "Laravel", "Node.js", "Nest.js", "Python", "Go", "Microservices Architecture"],
-  },
-  {
-    category: "Cloud & Infrastructure",
-    skills: ["Kubernetes", "Docker", "ArgoCD", "GitOps", "Azure", "AWS", "Github Actions"],
-  },
-  {
-    category: "DevOps & Observability",
+    category: "Backend & Distributed Systems",
     skills: [
-      "DevOps",
+      "Node.js",
+      "Go",
+      "Python",
+      "FastAPI",
+      "PHP",
+      "Laravel",
+      "Laravel Octane",
+      "Swoole",
+      "Nest.js",
+      "Microservices Architecture",
+      "System Design",
+    ],
+  },
+  {
+    category: "Cloud & Platform Engineering",
+    skills: [
+      "Kubernetes",
+      "Docker",
+      "Terraform",
+      "Helm",
+      "ArgoCD",
+      "GitOps",
+      "Jenkins",
+      "GitHub Actions",
+      "CI/CD",
+      "AWS",
+      "Azure",
+      "GCP",
+    ],
+  },
+  {
+    category: "Observability & Reliability",
+    skills: [
       "Grafana",
-      "ELK Stack",
+      "Prometheus",
       "Loki",
       "Tempo",
-      "Prometheus",
+      "ELK Stack",
       "Langfuse",
+      "Distributed Tracing",
       "Performance Optimization",
-      "System Design",
     ],
   },
   {
     category: "Databases & Scalability",
     skills: [
       "MySQL",
+      "PostgreSQL",
       "MongoDB",
       "Redis",
+      "DuckDB",
+      "ProxySQL",
       "Kafka",
       "Database Design",
       "Query Optimization",
@@ -38,7 +65,7 @@ export const skills: SkillCategory[] = [
   },
   {
     category: "Frontend Development",
-    skills: ["TypeScript", "React", "Next.js", "Vue.js", "Tailwind CSS"],
+    skills: ["TypeScript", "React", "Next.js", "Micro-frontends", "Design Systems", "Vue.js", "Tailwind CSS"],
   },
   {
     category: "Real-time & Integration",

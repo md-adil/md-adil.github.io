@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronDown } from "lucide-react";
-import { useState, type ReactElement, cloneElement } from "react";
+import { useRef, useState, type ReactElement, cloneElement } from "react";
 import { twMerge } from "tailwind-merge";
 import { Button } from "./button";
 import { Modal } from "./modal";
@@ -12,8 +12,11 @@ interface ExpandableProps {
   className?: string;
   buttonClassName?: string;
   showMoreText?: string;
+  showLessText?: string;
   title: string;
   modalClassName?: string;
+  /** "modal" opens every item in a dialog; "inline" expands the list in place with a Show Less toggle. */
+  mode?: "modal" | "inline";
 }
 
 export function Expandable({
@@ -22,43 +25,72 @@ export function Expandable({
   className = "",
   buttonClassName = "",
   showMoreText = "Show All",
+  showLessText = "Show Less",
   title,
   modalClassName,
+  mode = "modal",
 }: ExpandableProps) {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const shouldShowButton = children.length > count || true;
+  const [isOpen, setIsOpen] = useState(false);
+  const listRef = useRef<HTMLDivElement>(null);
+  const inline = mode === "inline";
+  const shouldShowButton = inline ? children.length > count : true;
+  const expanded = inline && isOpen;
+
+  function toggle() {
+    if (!inline) {
+      setIsOpen(true);
+      return;
+    }
+    if (isOpen) {
+      // Collapsing removes everything below the fold; bring the list back into view if its top scrolled away.
+      const top = listRef.current?.getBoundingClientRect().top ?? 0;
+      if (top < 0) {
+        listRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+    setIsOpen(!isOpen);
+  }
+
+  const label = expanded ? showLessText : showMoreText;
 
   return (
     <>
-      <div className={className}>
+      <div ref={listRef} className={twMerge(className, "scroll-mt-24")}>
         {children.map((child, index) =>
           cloneElement(child, {
-            className: twMerge(child.props.className, index >= count && "hidden"),
+            className: twMerge(child.props.className, index >= count && !expanded && "hidden"),
             key: index,
           }),
         )}
       </div>
 
-      {/* Show More button */}
       {shouldShowButton && (
         <div className="mt-8 flex justify-center">
           <Button
-            onClick={() => setIsModalOpen(true)}
+            onClick={toggle}
             variant="secondary"
             rounded
             className={twMerge("group flex cursor-pointer items-center gap-2 bg-white", buttonClassName)}
-            aria-label={showMoreText}
+            aria-label={label}
+            aria-expanded={inline ? expanded : undefined}
           >
-            <span>{showMoreText}</span>
-            <ChevronDown size={18} className="transition-transform duration-300 group-hover:translate-y-0.5" />
+            <span>{label}</span>
+            <ChevronDown
+              size={18}
+              className={twMerge(
+                "transition-transform duration-300",
+                expanded ? "rotate-180 group-hover:-translate-y-0.5" : "group-hover:translate-y-0.5",
+              )}
+            />
           </Button>
         </div>
       )}
 
-      {/* Modal with all items */}
-      <Modal open={isModalOpen} onOpenChange={setIsModalOpen} title={title} className={modalClassName}>
-        <div className={className}>{children}</div>
-      </Modal>
+      {!inline && (
+        <Modal open={isOpen} onOpenChange={setIsOpen} title={title} className={modalClassName}>
+          <div className={className}>{children}</div>
+        </Modal>
+      )}
     </>
   );
 }

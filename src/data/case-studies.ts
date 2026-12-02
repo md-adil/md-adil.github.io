@@ -45,7 +45,7 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "observability",
     title: "Real-time Observability Platform",
-    client: "Clients",
+    client: "SaaS Platforms",
     challenge: "No visibility into distributed systems. Took 4+ hours to debug production issues.",
     solution:
       "Built observability stack with distributed tracing, centralized logs, and real-time metrics using Grafana and ELK.",

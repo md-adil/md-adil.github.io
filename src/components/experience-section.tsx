@@ -17,7 +17,7 @@ export function ExperienceSection() {
           subtitle="A track record of delivering scalable solutions in complex environments."
         />
 
-        <Expandable title="Experiences" count={2} className="space-y-12 pl-3">
+        <Expandable title="Experiences" count={2} mode="inline" className="space-y-12 pl-3">
           {experiences.map((exp) => (
             <MotionSection
               key={exp.id}
