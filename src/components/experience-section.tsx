@@ -36,10 +36,12 @@ export function ExperienceSection() {
                     <Briefcase size={16} /> {exp.company}
                   </div>
                 </div>
-                <div className="flex items-center gap-2 self-start rounded-full bg-slate-50 px-3 py-1 font-medium text-slate-500">
-                  <Calendar size={14} />
-                  <span className="text-sm">{exp.period}</span>
-                </div>
+                {exp.period && (
+                  <div className="flex items-center gap-2 self-start rounded-full bg-slate-50 px-3 py-1 font-medium text-slate-500">
+                    <Calendar size={14} />
+                    <span className="text-sm">{exp.period}</span>
+                  </div>
+                )}
               </div>
 
               <p className="mb-6 max-w-4xl text-lg leading-relaxed text-slate-600">{exp.description}</p>

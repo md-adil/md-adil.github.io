@@ -21,7 +21,7 @@ This portfolio is built with modern web technologies:
 
 ### Prerequisites
 
-- Node.js 18+ and npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- [Bun](https://bun.sh) (version pinned in `.bun-version`)
 
 ### Installation
 
@@ -33,10 +33,10 @@ git clone https://github.com/md-adil/md-adil.github.io.git
 cd md-adil.github.io
 
 # Install dependencies
-npm install
+bun install
 
 # Start the development server
-npm run dev
+bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
@@ -44,11 +44,8 @@ Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 ### Build for Production
 
 ```sh
-# Create an optimized production build
-npm run build
-
-# Start the production server
-npm start
+# Create a static export in ./out
+bun run build
 ```
 
 ## Features

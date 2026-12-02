@@ -1,0 +1,7 @@
+{
+  "title": "YACS: Peer-to-Peer Chat That Falls Back Gracefully",
+  "description": "A chat app that needs no phone number or address book. How YACS sends each message directly between devices when it can, relays or queues it when it can't, verifies who's on the other end, and keeps working offline.",
+  "publishedAt": "2026-12-02",
+  "readingMinutes": 11,
+  "tags": ["WebRTC", "Real-time Systems", "PWA", "Open Source"]
+}

@@ -6,7 +6,7 @@ export const caseStudies: CaseStudy[] = [
     title: "ProxySQL for Horizontal Database Scaling",
     client: "EdTech & SaaS Platforms",
     challenge:
-      "ORMs like Knex don't natively support multiple read replicas. PHP services lack connection pooling. Database became a bottleneck under high load.",
+      "Query builders like Knex don't natively support multiple read replicas. PHP services lack connection pooling. Database became a bottleneck under high load.",
     solution:
       "Implemented ProxySQL as database proxy layer. Enabled connection multiplexing, read/write splitting, query routing, and automatic failover across multiple read replicas.",
     results: [
@@ -23,7 +23,7 @@ export const caseStudies: CaseStudy[] = [
     challenge: "Platform was slow - 800ms average response time. PHP-FPM couldn't handle the load as users grew.",
     solution: "Migrated to Laravel Octane + Swoole. Added connection pooling and optimized queries.",
     results: [
-      "Response time: 800ms → 40-60ms (85% faster)",
+      "Response time: 800ms → 40-60ms (~93% faster)",
       "5× more concurrent requests",
       "Cut infrastructure costs by 30-40%",
     ],
@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
     challenge: "No visibility into distributed systems. Took 4+ hours to debug production issues.",
     solution:
       "Built observability stack with distributed tracing, centralized logs, and real-time metrics using Grafana and ELK.",
-    results: ["MTTR: 4+ hours → 30 minutes", "Reached 99.99% uptime", "Catch issues before users notice"],
+    results: ["MTTR: 4+ hours → 30 minutes", "Reached 99.9% uptime", "Catch issues before users notice"],
     technologies: ["Grafana", "ELK Stack", "Loki", "Tempo", "Prometheus", "Kubernetes"],
   },
   {
@@ -74,7 +74,7 @@ export const caseStudies: CaseStudy[] = [
     challenge: "Inconsistent UI across apps. Slow frontend dev cycles. Bad Lighthouse scores.",
     solution:
       "Built design system with React and Storybook. Unified design tokens, reusable hooks, accessibility-first components.",
-    results: ["2-3× faster UI development", "Used across entire org", "99% Lighthouse score"],
+    results: ["2-3× faster UI development", "Used by 15+ teams", "99% Lighthouse score"],
     technologies: ["React", "Storybook", "TypeScript", "Emotion", "A11Y", "Performance Optimization"],
   },
 ];

@@ -149,7 +149,7 @@ groups:
 
       <h2>What changed</h2>
       <p>
-        MTTR fell from more than four hours to about thirty minutes. The platform reached 99.99% uptime. And more
+        MTTR fell from more than four hours to about thirty minutes. The platform reached 99.9% uptime. And more
         problems were caught before users noticed them, because a burning error budget or a latency regression after a
         deploy now shows up on a dashboard before it shows up in a support queue.
       </p>

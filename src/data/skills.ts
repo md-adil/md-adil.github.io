@@ -18,6 +18,7 @@ export const skills: SkillCategory[] = [
       "Loki",
       "Tempo",
       "Prometheus",
+      "Langfuse",
       "Performance Optimization",
       "System Design",
     ],

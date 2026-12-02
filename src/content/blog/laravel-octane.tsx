@@ -145,7 +145,7 @@ php artisan octane:start --workers=8 --task-workers=4 --max-requests=500
 
       <h2>What changed</h2>
       <p>
-        Average response time fell from about 800 ms to 40–60 ms, roughly 85% faster. Each server handled about five
+        Average response time fell from about 800 ms to 40–60 ms, roughly 93% faster. Each server handled about five
         times as many concurrent requests, so the same traffic needed fewer servers, and infrastructure costs fell by
         30–40%.
       </p>

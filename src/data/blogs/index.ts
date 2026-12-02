@@ -7,9 +7,11 @@ import microservices from "./microservices.json" with { type: "json" };
 import minimajs from "./minimajs.json" with { type: "json" };
 import observability from "./observability.json" with { type: "json" };
 import proxysqlHorizontalScaling from "./proxysql-horizontal-scaling.json" with { type: "json" };
+import yacs from "./yacs.json" with { type: "json" };
 
 /** Post metadata keyed by slug; each entry lives in `./blogs/<slug>.json`. */
 export const blogPosts = {
+  yacs,
   lizard,
   minimajs,
   "argocd-gitops": argocdGitops,
@@ -24,6 +26,7 @@ export type BlogSlug = keyof typeof blogPosts;
 
 /** Display order on /blog, and the sequence used for previous/next links. */
 export const blogPostOrder: BlogSlug[] = [
+  "yacs",
   "lizard",
   "minimajs",
   "argocd-gitops",

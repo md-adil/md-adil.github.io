@@ -2,11 +2,27 @@ import { type Experience } from "./types";
 
 export const experiences: Experience[] = [
   {
+    id: "bajaj-finserv-health",
+    role: "Sr. Software Architect",
+    company: "Bajaj Finserv Health",
+    period: "October 2020 - Present",
+    description:
+      "Leading architecture for a health-tech platform serving 1M+ users. Promoted Sr. Software Engineer (2020) → Architect (2022) → Sr. Software Architect (2023).",
+    highlights: [
+      "Led Smart Reports & OCR team; architected the Python (FastAPI) service processing 100K+ medical documents/month",
+      'Built "Capsule" design system (design.bajajfinservhealth.in) - used by 15+ teams, 99% Lighthouse score, 2-3× faster feature development',
+      "Introduced ArgoCD GitOps for 600+ microservices and migrated to micro-frontends with Next.js",
+      "Rebuilt the public frontend with Next.js, improving SEO by 300%",
+      "Cut deployment time by 80% (10min → 2min) and Docker image size by 99%",
+      "Set coding standards across engineering org",
+    ],
+    technologies: ["React", "Next.js", "TS", "ArgoCD", "K8s", "Docker", "Azure", "Node.js", "Microfrontends", "Langfuse"],
+  },
+  {
     id: "independent",
-    role: "Independent Consulting",
+    role: "Independent Consultant",
     company: "Self-Employed",
-    period: "2022 - Present",
-    description: "Consulting for startups on cloud architecture, microservices, and DevOps.",
+    description: "Consulted for startups on cloud architecture, microservices, and DevOps.",
     highlights: [
       "Built full DevOps pipeline with Jenkins, Kubernetes, and GitOps from scratch",
       "Migrated monolithic Laravel app to microservices (Node.js + Go + Laravel Octane)",
@@ -18,27 +34,12 @@ export const experiences: Experience[] = [
     technologies: ["K8s", "Jenkins", "Node.js", "Go", "Laravel", "Swoole", "Grafana", "Loki", "ELK"],
   },
   {
-    id: "bajaj-finserv-health",
-    role: "Sr. Software Architect",
-    company: "Bajaj Finserv Health",
-    period: "October 2020 - Present",
-    description: "Leading architecture for health-tech platform serving millions of users.",
-    highlights: [
-      "Led Smart Reports & OCR team using AI to extract medical data from reports",
-      'Built "Capsule" design system (design.bajajfinservhealth.in) - 99% Lighthouse score, used across the company',
-      "Introduced ArgoCD GitOps and migrated to micro-frontends with Next.js",
-      "Cut deployment time by 80% and Docker image size by 99%",
-      "Created React component library adopted by all product teams",
-      "Set coding standards across engineering org",
-    ],
-    technologies: ["React", "Next.js", "TS", "ArgoCD", "K8s", "Docker", "Azure", "Node.js", "Microfrontends"],
-  },
-  {
     id: "bigly",
-    role: "Director & Tech Lead",
+    role: "Co-founder & Tech Lead (Part-time)",
     company: "Bigly Technology Pvt. Ltd.",
     period: "March 2017 - October 2020",
-    description: "Co-founded e-commerce platform helping online sellers manage their business.",
+    description:
+      "Co-founded, part-time alongside my full-time role at BigRadar, an e-commerce platform helping online sellers manage their business.",
     highlights: [
       "Built and owned an end-to-end e-commerce / social-commerce platform.",
       "Led system design and hands-on development across frontend, backend, and APIs",
@@ -50,7 +51,7 @@ export const experiences: Experience[] = [
   },
   {
     id: "bigradar",
-    role: "Lead Software Engineer",
+    role: "Tech Lead & Full Stack Engineer",
     company: "BigRadar",
     period: "April 2017 - October 2020",
     description: "Built real-time chat platform from scratch, handling thousands of concurrent users.",

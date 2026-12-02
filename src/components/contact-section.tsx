@@ -1,6 +1,6 @@
 "use client";
 
-import { Mail, Phone, MapPin, MessageCircle as ChatIcon } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 import { SectionId } from "@/data";
 import { type ReactNode } from "react";
 import { MotionSection, StaggerGroup, StaggerItem } from "./ui/motion";
@@ -53,12 +53,6 @@ export function ContactSection() {
       href: "https://www.npmjs.com/~adil.sudo",
       icon: <NpmIcon size={20} />,
       name: "NpmJS",
-      external: true,
-    },
-    {
-      href: "https://yacs.in/@/admin",
-      icon: <ChatIcon size={20} aria-hidden="true" />,
-      name: "Chat",
       external: true,
     },
   ];

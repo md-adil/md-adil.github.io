@@ -10,6 +10,26 @@ export const projects: Project[] = [
     link: "https://minimajs.com",
     github: "https://github.com/minima-js/minimajs",
   },
+  {
+    id: "lizard-console",
+    title: "Lizard Console – One Console for Every Database",
+    description:
+      "Self-hosted console for Postgres, MySQL and MongoDB. Auto-generated CRUD UI from schema introspection, plain-English querying with the SQL always shown, and prompt-driven dashboards with cross-database joins powered by DuckDB. No tables added to your databases.",
+    technologies: ["TypeScript", "Next.js", "DuckDB", "PostgreSQL", "MySQL", "MongoDB", "AI Agents"],
+    metric: "Open Source / Apache-2.0",
+    link: "https://lizardconsole.github.io/",
+    github: "https://github.com/lizardconsole/lizard",
+  },
+  {
+    id: "yet-another-chatting-software",
+    title: "YACS (Yet Another Chatting Software)",
+    description:
+      "Self-hosted messaging PWA: chat, call and share files with anyone without sharing contacts. Connect by link or QR code; direct messages and voice/video calls go peer to peer over WebRTC, with resumable file transfer. Ships as one Docker image.",
+    technologies: ["React", "TypeScript", "WebRTC", "WebSocket", "Node.js", "MongoDB", "Protobuf", "PWA", "Docker"],
+    metric: "Open Source / Apache-2.0",
+    link: "https://yacs-app.github.io/",
+    github: "https://github.com/yacs-app/yacs",
+  },
 
   {
     id: "scalable-video-streaming-platform",
@@ -27,20 +47,11 @@ export const projects: Project[] = [
     github: "https://github.com/md-adil/image-optimizer",
   },
   {
-    id: "yet-another-chatting-software",
-    title: "YACS (Yet Another Chatting Software)",
-    description:
-      "Chat with anyone without sharing contacts - built during lockdown. PWA with smooth animations and offline support.",
-    technologies: ["React", "TypeScript", "WebRTC", "WebSocket", "Node.js", "MongoDB", "Protobuf", "PWA"],
-    metric: "Native-Smooth Performance",
-    link: "https://yacs.in",
-  },
-  {
     id: "os2",
     title: "react-read-otp",
-    description: "React hook for automatic OTP input handling. Used by 1.2k+ projects weekly.",
+    description: "React hook for automatic OTP input handling using the WebOTP API.",
     technologies: ["React", "TypeScript", "WebOTP API"],
-    metric: "1.2k+ Weekly Downloads",
+    metric: "~600 Weekly Downloads",
     npm: "https://www.npmjs.com/package/react-read-otp",
     github: "https://github.com/md-adil/react-read-otp",
   },

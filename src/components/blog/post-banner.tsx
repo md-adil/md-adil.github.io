@@ -1,5 +1,16 @@
 import type { CSSProperties, ReactNode } from "react";
-import { Activity, Boxes, Braces, DatabaseZap, GitBranch, Network, Palette, Zap, type LucideIcon } from "lucide-react";
+import {
+  Activity,
+  Boxes,
+  Braces,
+  DatabaseZap,
+  GitBranch,
+  MessagesSquare,
+  Network,
+  Palette,
+  Zap,
+  type LucideIcon,
+} from "lucide-react";
 import type { BlogSlug } from "@/data/blogs";
 import { cn } from "@/lib/utils";
 
@@ -15,6 +26,7 @@ interface BannerTheme {
 
 /** Generated cover art for each post: no image files, just an accent, a pattern and an icon. */
 const themes: Record<BlogSlug, BannerTheme> = {
+  yacs: { icon: MessagesSquare, accent: "#60a5fa", pattern: "rings", label: "WebRTC · Real-time" },
   lizard: { icon: DatabaseZap, accent: "#34d399", pattern: "grid", label: "AI · Databases" },
   minimajs: { icon: Braces, accent: "#a78bfa", pattern: "dots", label: "Open Source" },
   "argocd-gitops": { icon: GitBranch, accent: "#fb923c", pattern: "diagonal", label: "GitOps" },
