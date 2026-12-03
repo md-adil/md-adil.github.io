@@ -16,7 +16,7 @@ export const experiences: Experience[] = [
       "Cut deployment time by 80% (10min → 2min) and Docker image size by 99%",
       "Set coding standards across engineering org",
     ],
-    technologies: ["React", "Next.js", "TS", "ArgoCD", "K8s", "Docker", "Azure", "Node.js", "Microfrontends", "Langfuse"],
+    technologies: ["React", "Next.js", "TS", "ArgoCD", "K8s", "Docker", "Azure", "Node.js", "Nest.js", "Microfrontends", "Langfuse"],
   },
   {
     id: "bigradar",
@@ -30,7 +30,7 @@ export const experiences: Experience[] = [
       "Built internal frameworks (MongoDB ORM and Express wrapper) to reduce boilerplate and improve code consistency.",
       "Worked closely with founders to ship features quickly and onboard early customers.",
     ],
-    technologies: ["Node.js", "Express.js", "MongoDB", "MySQL", "React", "WebSockets", "Redis"],
+    technologies: ["Node.js", "Express.js", "MongoDB", "MySQL", "React", "Next.js", "WebSockets", "Redis"],
   },
   {
     id: "bigly",
@@ -59,7 +59,7 @@ export const experiences: Experience[] = [
       "Optimized MySQL schema and indexes, improved query performance, and reduced load failures.",
       "Introduced coding standards and modular architecture.",
     ],
-    technologies: ["PHP", "Node.js", "Laravel", "MySQL", "MongoDB"],
+    technologies: ["PHP", "Node.js", "Laravel", "MySQL", "MongoDB", "Redis"],
   },
   {
     id: "guru-infoways",

@@ -20,6 +20,16 @@ export interface Experience {
   technologies: string[];
 }
 
+export interface SkillYears {
+  name: string;
+  /** Year you started using the skill. */
+  since: number;
+  /** Year you stopped (or stopped using it regularly); omit while you still use it regularly. */
+  until?: number;
+  /** Still used now and then. Years count only up to `until` (or to now when `until` is omitted). */
+  occasional?: boolean;
+}
+
 export interface SkillCategory {
   category: string;
   skills: string[];
@@ -58,6 +68,7 @@ export enum SectionId {
   EXPERIENCE = "experience",
   EDUCATION = "education",
   SKILLS = "skills",
+  SKILL_YEARS = "skill-years",
   PROJECTS = "projects",
   CASE_STUDIES = "case-studies",
   CONTACT = "contact",

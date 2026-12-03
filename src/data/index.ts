@@ -5,6 +5,7 @@ export * from "./personal-info";
 export * from "./experiences";
 export * from "./education";
 export * from "./skills";
+export * from "./skill-years";
 export * from "./projects";
 export * from "./case-studies";
 export * from "./blogs";
